@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import '../widgets/card_icone.dart';
 import 'tela_perfil.dart';
+import 'tela_configuracao.dart';
+import 'tela_favoritos.dart';
 
 class TelaHome extends StatefulWidget {
   const TelaHome({super.key});
@@ -76,7 +78,8 @@ class _TelaHomeState extends State<TelaHome> {
               textoBotao: 'Configurar',
               cor: Colors.green,
               onPressed: () {
-                mudarMensagem('Você clicou em Configurações');
+                Navigator.push(context,
+                    MaterialPageRoute(builder: (context) => TelaConfiguracao()));
               },
             ),
             CardIcone(
@@ -86,7 +89,8 @@ class _TelaHomeState extends State<TelaHome> {
               textoBotao: 'Abrir',
               cor: Colors.red,
               onPressed: () {
-                mudarMensagem('Você clicou em Favoritos');
+               Navigator.push(context,
+                    MaterialPageRoute(builder: (context) => TelaFavoritos()));
               },
             ),
             CardIcone(
